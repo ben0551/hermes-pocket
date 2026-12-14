@@ -1,0 +1,33 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "heypocket",
+  "version": "0.1.0",
+  "description": "Search your Pocket recordings, read meeting notes and transcripts, and work with the action items Pocket generates, through Pocket's official MCP server.",
+  "author": {
+    "name": "Ben Fischer",
+    "url": "https://github.com/ben0551"
+  },
+  "homepage": "https://github.com/ben0551/hermes-pocket",
+  "repository": "https://github.com/ben0551/hermes-pocket",
+  "license": "MIT",
+  "keywords": [
+    "pocket",
+    "heypocket",
+    "meetings",
+    "transcripts",
+    "action-items",
+    "mcp"
+  ],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "config_schema": {
+        "api_key": {
+          "type": "secret",
+          "env": "POCKETAI_API_KEY",
+          "label": "Pocket API key",
+          "description": "From Pocket → Settings → Developer → API Keys. Use a Read & write key (starts with pk_) if you want the agent to update action items; a read-only key cannot."
+        }
+      }
+    }
+  }
+}
